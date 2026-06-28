@@ -1,0 +1,29 @@
+Upsampling: https://www.ibm.com/think/topics/upsampling#1003835709
+Downsampling: https://www.ibm.com/think/topics/downsampling#1003835708
+Synthetic Data: https://www.ibm.com/think/topics/synthetic-data#1003835707
+Data Leakage: https://www.ibm.com/think/topics/data-leakage-machine-learning#1003835706
+
+Feature Engineering: https://www.sigmacomputing.com/blog/calculate-a-moving-average
+
+Correlation Coffecient: https://www.geeksforgeeks.org/maths/correlation-coefficient-formula/
+
+Confusion matrix: https://www.geeksforgeeks.org/machine-learning/calculating-precision-and-recall-for-multiclass-classification-using-confusion-matrix/
+
+Must Read: 12 Types of Neural Networks in Deep Learninghttps://www.analyticsvidhya.com/blog/2020/02/cnn-vs-rnn-vs-mlp-analyzing-3-types-of-neural-networks-in-deep-learning/
+
+Why Uncertainty in Machine Learning Is Conceptually Broken
+
+https://chrhenning.com/blog/2026/uncertainty-decomposition/
+
+LR: https://developers.google.com/machine-learning/crash-course/linear-regression
+
+https://christophm.github.io/interpretable-ml-book/
+
+Step by Step Guide: Transfer Learning Using Pre-trained Models in Deep Learning
+
+https://www.analyticsvidhya.com/blog/2017/06/transfer-learning-the-art-of-fine-tuning-a-pre-trained-model/
+
+
+K-Means Code Example
+
+Ref: https://github.com/free-to-learn/Machine-Learning-Concepts/blob/master/Introduction-to-K-means-Clustering-Example.ipynb
